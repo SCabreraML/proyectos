@@ -1,0 +1,7 @@
+Voy a utilizar Bootstrap
+
+Utilice grid en el apartado de experiencia
+
+Usé un Transition en mi botón de suscripción que cambia de color, el Transform 
+se expande al acercar el mouse al botón, y un Animation para hacer una animación que cuando se abrá la página
+se centre mi nombre.
